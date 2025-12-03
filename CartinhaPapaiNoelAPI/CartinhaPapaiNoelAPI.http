@@ -1,0 +1,6 @@
+@CartinhaPapaiNoelAPI_HostAddress = http://localhost:5041
+
+GET {{CartinhaPapaiNoelAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
